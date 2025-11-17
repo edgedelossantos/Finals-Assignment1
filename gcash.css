@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4ff;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 450px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #0B4DFF;
+    margin-bottom: 30px;
+}
+
+.cashin-options {
+    display: grid;
+    gap: 20px;
+}
+
+.option-card {
+    background-color: #e9efff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.option-card img {
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+.option-card:hover {
+    background-color: #d9e4ff;
+    border-color: #0B4DFF;
+    transform: translateY(-3px);
+}
+
+.option-card h3 {
+    margin: 5px 0;
+    color: #0B4DFF;
+}
+
+.option-card p {
+    font-size: 13px;
+    color: #333;
+}
